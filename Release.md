@@ -15,6 +15,14 @@ Releases are handled via GitHub Workflows.
   * GitHub release is created
   * Artifacts for fatjar and os binaries uploaded
 
+## Release Notes
+There are some optional steps for GitHub Release what comes for release content.
+
+* GitHub Release body is translated via _mustache_ template in `.github/rlnotes.mustache`.
+* Related issues for _milestone_ are added as list
+* Optionally you can add _headers_ and _footers_ to body just by creating issues and tag those as particular _milestone_, `automation/rlnotes-header` and/or `automation/rlnotes-footer` and content from issue _header_ and _body_ will be added as is.
+* For headers and footers you can for example add images into an issue an link those in a body which is helpful for adding i.e. screencasts
+
 # Need to Release Again?
 
 Releasing again with a same milestone would fail so you need to:

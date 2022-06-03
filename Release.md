@@ -14,6 +14,7 @@ Releases are handled via GitHub Workflows.
   * Matrix build for os's are done for graal binaries are uploaded as artifacts
   * GitHub release is created
   * Artifacts for fatjar and os binaries uploaded
+  * GitHub release is create as a _draft_ so you need to release it manually
 
 ## Release Notes
 There are some optional steps for GitHub Release what comes for release content.

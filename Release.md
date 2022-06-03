@@ -11,7 +11,7 @@ Releases are handled via GitHub Workflows.
   * Project version is modified from `0.0.1-SNAPSHOT` to `0.0.1-M1`
   * Changes are committed and pushed to GitHub with branch `0.0.1-M1` and tag `v0.0.1-M1`
   * Fatjar is build on linux and uploaded as artifact as we only need one jar
-  * Matrix build for os's are done for graal binaries and uploaded as artifacts
+  * Matrix build for os's are done for graal binaries are uploaded as artifacts
   * GitHub release is created
   * Artifacts for fatjar and os binaries uploaded
 
@@ -32,3 +32,4 @@ Releasing again with a same milestone would fail so you need to:
   * `git push origin :0.0.1-M1`
 * Delete release tag `v0.0.1-M1`
   * `git push origin :v0.0.1-M1`
+* Run release again

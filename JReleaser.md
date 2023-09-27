@@ -1,0 +1,1 @@
+This page contains info about JReleaser we use during a build.

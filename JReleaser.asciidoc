@@ -1,0 +1,20 @@
+This page contains info about JReleaser we use during a build. JReleaser is used for both snapshots are releases. Main difference is that as JReleaser is meant for a production tool it will skip some publishing parts for snapshots.
+
+# Running Locally
+We don't do releases locally but sometimes it's convenient to try things out in your own system. Maybe you're just trying things out or preparing to modify JReleaser scripts.
+
+* Install JReleaser from https://github.com/jreleaser/jreleaser/releases
+
+## Create GitHub PAT
+Use fine grained PAT to give access **only** to your own repos, then you're not messing up anything in production. Needed permissions in fine grained PAT is read/write with Contents. With fine grained PAT **only** add target repos in your own account/org.
+
+## Prepare to Run JReleaser
+JReleaser expects some things to exist, so run a build and setup jdks.
+
+```
+./gradlew build -x test
+./gradlew -PcliRelease=true setupJdks
+export JRELEASER_GITHUB_TOKEN=<PAT>
+```
+## Testing homebrew:
+

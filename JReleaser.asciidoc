@@ -16,5 +16,27 @@ JReleaser expects some things to exist, so run a build and setup jdks.
 ./gradlew -PcliRelease=true setupJdks
 export JRELEASER_GITHUB_TOKEN=<PAT>
 ```
-## Testing homebrew:
+
+## Homebrew
+
+### Create Brew Repository
+JReleaser will not publish snapshots to brew repo so you need to build non-snapshot version locally.
+
+### Testing
+
+We're running in a container which can be thrown away. Prepare a container:
+```
+docker run --name jr-ubuntu-1804-brew -d -t ubuntu:18.04
+docker exec -it jr-ubuntu-1804-brew bash
+
+apt update
+apt install -y git curl gcc
+```
+
+Install brew:
+```
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+(echo; echo 'eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"') >> /root/.profile
+eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+```
 

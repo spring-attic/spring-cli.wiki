@@ -14,3 +14,4 @@ Releases are handled via GitHub Workflows.
 * When release is completed successfully:
   * Close milestone `0.0.1`
   * Manually update version in `gradle.properties`
+  * Run `Deploy Docs` workflow against `docs-build` branch without any arguments

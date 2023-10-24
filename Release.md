@@ -11,4 +11,6 @@ Releases are handled via GitHub Workflows.
   * Project version is modified from `0.0.1-SNAPSHOT` to `0.0.1`
   * Changes are committed and pushed to GitHub with branch `0.0.1` and tag `v0.0.1`
   * JReleaser does its magic and creates a new release under github
-* When release is completed successfully, manually update version in `gradle.properties`
+* When release is completed successfully:
+  * Close milestone `0.0.1`
+  * Manually update version in `gradle.properties`

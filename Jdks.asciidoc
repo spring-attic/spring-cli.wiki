@@ -3,6 +3,7 @@ Jdks used as source for building bundled jdks via jlink are defined in `build.gr
 * Look new versions from https://bell-sw.com/pages/downloads[Bellsoft Downloads]
 * Change download links and sha's.
 * Gradle verify tasks will report and show sha's mismatch.
+* Change target jdk paths in `jreleaser.yml`
 
 ```
 $ ./gradlew tasks -PcliRelease=true

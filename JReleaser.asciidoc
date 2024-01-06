@@ -44,6 +44,10 @@ builds from any branch.
 
 # Testing Artifacts
 
+## Environments
+
+For Windows https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/ provides good images for getting vm's up and running quickly. For MacOS https://github.com/myspaghetti/macos-virtualbox has a nice way to setup vm on a Linux.
+
 ## Homebrew
 
 We're running in a container which can be thrown away. Prepare a container:
